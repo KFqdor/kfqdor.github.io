@@ -1,4 +1,3 @@
-
 ---
 title: "Papers"
 summary: "Mathematical notes and lecture materials."
@@ -9,6 +8,8 @@ layout: default
 # Mathematical Notes
 
 A collection of notes on various topics in mathematics.
+
+The documents are continuously revised and expanded.
 
 ## Contents
 
