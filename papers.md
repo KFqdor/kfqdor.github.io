@@ -4,6 +4,7 @@ title: "Papers"
 summary: "Mathematical notes and lecture materials."
 date: 2026-12-18
 layout: default
+permalink: /papers/
 ---
 
 # Mathematical Notes
