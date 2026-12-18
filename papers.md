@@ -1,18 +1,23 @@
+
 ---
 title: "Papers"
-summary: "About this page."
-date: 2016-04-13
+summary: "Mathematical notes and writings."
+date: 2026-12-18
 layout: default
 ---
 
-"Papers" introductory paragraph.
+Здесь собраны мои математические записи, заметки и небольшие исследования.
 
-## Working papers
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer luctus molestie libero id blandit. Ut condimentum urna eget cursus scelerisque. Proin bibendum finibus urna. Aenean blandit, ligula ac faucibus posuere, felis est consequat est, id mollis ligula velit id erat. Vivamus in ullamcorper ex, nec faucibus diam. Aenean eros purus, elementum sed nunc vitae, faucibus semper nibh. In ac nisl vitae massa scelerisque sagittis a elementum lectus.
+## Algebra
 
-## Published papers
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer luctus molestie libero id blandit. Ut condimentum urna eget cursus scelerisque. Proin bibendum finibus urna. Aenean blandit, ligula ac faucibus posuere, felis est consequat est, id mollis ligula velit id erat. Vivamus in ullamcorper ex, nec faucibus diam. Aenean eros purus, elementum sed nunc vitae, faucibus semper nibh. In ac nisl vitae massa scelerisque sagittis a elementum lectus.
+- [Commutative Algebra](papers/commutative-algebra)
+- [Abstract Algebra](papers/abstract-algebra)
 
-Here is a paper, which you can find at [ResearchGate](http://dx.doi.org/10.13140/RG.2.1.1137.2247).
+## Geometry and Topology
 
-<iframe style="margin: 10px 0 40px 0;" class="pdf-iframe" src="https://drive.google.com/file/d/0B-xXQEsWEjrUUmpBdkhIVS10YjA/preview" width="100%" height="768"></iframe>
+- [Algebraic Geometry](papers/algebraic-geometry)
+- [Topology](papers/topology)
+
+## Analysis
+
+- [Mathematical Analysis](papers/mathematical-analysis)
