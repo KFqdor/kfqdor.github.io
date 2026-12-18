@@ -359,3 +359,81 @@ pre {
 @media only screen and (min-width: 992px) {}
 @media only screen and (min-width: 1200px) {}
 
+/* Dark academic theme */
+
+body {
+    background-color: #242629;
+    color: #e6e6e6;
+}
+
+main article,
+.mobile_header,
+.sidebar.col-md-3 {
+    background-color: #2e3136;
+    color: #e6e6e6;
+    box-shadow: none;
+}
+
+main article {
+    border: 1px solid #41454c;
+    border-radius: 6px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff;
+}
+
+p, li, td, th, blockquote {
+    color: #e0e0e0;
+}
+
+a,
+a:link,
+a:visited,
+article a,
+.sidebar h2 a,
+.nav.navigation li a {
+    color: #8ab4f8;
+}
+
+a:hover,
+a:active {
+    color: #c4dcff;
+}
+
+.sidebar.col-md-3 {
+    border-right: 1px solid #41454c;
+}
+
+.nav.navigation li {
+    border-color: #41454c;
+}
+
+hr,
+table,
+th,
+td {
+    border-color: #41454c;
+}
+
+table th {
+    color: #ffffff;
+}
+
+table td {
+    color: #e0e0e0;
+}
+
+pre {
+    background-color: #202226;
+    color: #e6e6e6;
+}
+
+main footer {
+    color: #aaaaaa;
+}
+
+main footer a {
+    color: #8ab4f8;
+}
+
