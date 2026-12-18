@@ -437,3 +437,67 @@ main footer a {
     color: #8ab4f8;
 }
 
+/* Dark theme */
+
+html,
+body,
+.pure-container,
+.pure-pusher-container,
+.pure-pusher,
+.container-fluid,
+.container-fluid .row,
+main.content {
+    background: #242629 !important;
+    color: #eeeeee !important;
+}
+
+main article,
+.mobile_header,
+.sidebar.col-md-3 {
+    background: #2e3136 !important;
+    color: #eeeeee !important;
+    box-shadow: none !important;
+    border-color: #41454c !important;
+}
+
+article,
+article p,
+article li,
+article td,
+article th,
+main footer,
+.sidebar,
+.sidebar a {
+    color: #eeeeee !important;
+}
+
+article h1,
+article h2,
+article h3,
+article h4 {
+    color: #ffffff !important;
+}
+
+article a,
+article a:link,
+article a:visited {
+    color: #8ab4f8 !important;
+    border-color: #8ab4f8 !important;
+}
+
+article a:hover {
+    color: #c4dcff !important;
+}
+
+table,
+th,
+td,
+hr {
+    border-color: #41454c !important;
+}
+
+pre,
+code {
+    background: #202226 !important;
+    color: #eeeeee !important;
+}
