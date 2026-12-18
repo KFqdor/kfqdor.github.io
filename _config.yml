@@ -1,43 +1,22 @@
-name: Researcher
-description: Personal website
+name: Fedor
+description: Ghost
 menu:
  - page: About
    url: /about
- - page: Papers
-   url: /papers
-   links:
-    - title: Working papers
-      url: "#working-papers"
-    - title: Published papers
-      url: "#published-papers"
- - page: Research Projects
+
+ - page: Research
    url: /research
-   links:
-    - title: "Project One"
-      url: "#project-one"
-    - title: "Project Two"
-      url: "#project-two"
-    - title: "Project Three"
-      url: "#project-three"
-    - title: "Project Four"
-      url: "#project-four"
+
+ - page: Publications
+   url: /papers
+
  - page: Curriculum Vitae
    url: /cv
    links:
-    - title: Experience
-      url: "#experience"
     - title: Education
       url: "#education"
-    - title: Positions
-      url: "#positions"
-    - title: Miscellaneous
-      url: "#miscellaneous"
- - page: Teaching
-   url: /teaching
- - page: Media
-   url: /media
- - page: Accolades
-   url: /accolades
+    - title: Experience
+      url: "#experience"
 menu_external:
  - title: OleVik.me
    url: "http://olevik.me/"
@@ -47,7 +26,7 @@ menu_external:
    url: "https://no.linkedin.com/in/olehhvik"
  - title: Twitter
    url: "https://twitter.com/olehhv"
-mathjax: false
+mathjax: true
 markdown: kramdown
 encoding: utf-8
 baseurl: 
