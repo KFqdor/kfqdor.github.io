@@ -16,5 +16,5 @@ The documents are continuously revised and expanded.
 
 | Title | Subject | Formats |
 |:---|:---|:---|
-| Commutative Algebra | Algebra | [HTML](#) · [PDF](#) |
+| Commutative Algebra | Algebra | [HTML]({{ '/papers/commutative-algebra/' | relative_url }}) · PDF |
 | Algebraic Geometry | Geometry | [HTML](#) · [PDF](#) |
