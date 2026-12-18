@@ -1,12 +1,5 @@
-name: About
-description: Ghost
 menu:
-  - page: Papers
-    url: /papers
+ - page: Papers
+   url: /papers/
 
 menu_external: []
-mathjax: true
-markdown: kramdown
-encoding: utf-8
-baseurl: 
-locale: en_GB
