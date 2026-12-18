@@ -1,23 +1,23 @@
-
 ---
 title: "Papers"
-summary: "Mathematical notes and writings."
-date: 2026-12-18
 layout: default
 ---
 
-Здесь собраны мои математические записи, заметки и небольшие исследования.
+# Mathematical Notes
 
-## Algebra
+These notes cover various topics in mathematics.
+They are continuously revised and expanded.
 
-- [Commutative Algebra](papers/commutative-algebra)
-- [Abstract Algebra](papers/abstract-algebra)
+| Link | Subject | Version | Last updated |
+|:---|:---|:---|:---|
+| [CA](...) | Commutative Algebra | v1.0 | December 2026 |
+| [AG](...) | Algebraic Geometry | v1.0 | December 2026 |
 
-## Geometry and Topology
+## Commutative Algebra
 
-- [Algebraic Geometry](papers/algebraic-geometry)
-- [Topology](papers/topology)
+A collection of notes on commutative rings, modules,
+localization and integral extensions.
 
-## Analysis
+## Algebraic Geometry
 
-- [Mathematical Analysis](papers/mathematical-analysis)
+Notes on schemes, sheaves and morphisms.
