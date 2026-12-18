@@ -1,31 +1,10 @@
 name: Fedor
 description: Ghost
 menu:
- - page: About
-   url: /about
+  - page: Papers
+    url: /papers
 
- - page: Research
-   url: /research
-
- - page: Publications
-   url: /papers
-
- - page: Curriculum Vitae
-   url: /cv
-   links:
-    - title: Education
-      url: "#education"
-    - title: Experience
-      url: "#experience"
-menu_external:
- - title: OleVik.me
-   url: "http://olevik.me/"
- - title: Research Gate
-   url: "https://www.researchgate.net/profile/Ole_Vik"
- - title: LinkedIn
-   url: "https://no.linkedin.com/in/olehhvik"
- - title: Twitter
-   url: "https://twitter.com/olehhv"
+menu_external: []
 mathjax: true
 markdown: kramdown
 encoding: utf-8
